@@ -114029,3 +114029,319 @@ Stacktrace:
 2026-12-18 22:15:15 | INFO     | No change for umar - RS. 148.0
 2026-12-18 22:15:15 | INFO     | All checks completed. Worker shutting down.
 2026-12-18 22:15:15 | INFO     | All checks completed. Worker shutting down.
+2026-12-19 01:18:18 | INFO     | Price Spy Engine Triggered by Automation...
+2026-12-19 01:18:18 | INFO     | Price Spy Engine Triggered by Automation...
+2026-12-19 01:18:18 | INFO     | Checking: Hair Clipper Shaver
+2026-12-19 01:18:18 | INFO     | Checking: Hair Clipper Shaver
+2026-12-19 01:34:34 | INFO     | Opening chrome for: https://www.daraz.pk/products/daling-dl-9218-3-in-1-cpmact-size-rechargeable-hair-clipper-shaver-beard-styling-hair-removal-machine-i802042243-s3685099733.html
+2026-12-19 01:34:34 | INFO     | Opening chrome for: https://www.daraz.pk/products/daling-dl-9218-3-in-1-cpmact-size-rechargeable-hair-clipper-shaver-beard-styling-hair-removal-machine-i802042243-s3685099733.html
+2026-12-19 01:56:56 | ERROR    | Error Scraping https://www.daraz.pk/products/daling-dl-9218-3-in-1-cpmact-size-rechargeable-hair-clipper-shaver-beard-styling-hair-removal-machine-i802042243-s3685099733.html: Message: 
+Stacktrace:
+#0 0x563ba9413eca <unknown>
+#1 0x563ba8c19275 <unknown>
+#2 0x563ba8c5b891 <unknown>
+#3 0x563ba8c5ba91 <unknown>
+#4 0x563ba8c98bc4 <unknown>
+#5 0x563ba8c97233 <unknown>
+#6 0x563ba8c96a49 <unknown>
+#7 0x563ba8c52617 <unknown>
+#8 0x563ba8c5192f <unknown>
+#9 0x563ba8c52401 <unknown>
+#10 0x563ba93ce28c <unknown>
+#11 0x563ba93d640b <unknown>
+#12 0x563ba93bf5e5 <unknown>
+#13 0x563ba93d703e <unknown>
+#14 0x563ba93a7389 <unknown>
+#15 0x563ba93fe5a8 <unknown>
+#16 0x563ba93fe749 <unknown>
+#17 0x563ba9412562 <unknown>
+#18 0x7f855b0abf2b <unknown>
+#19 0x7f855b13f65c <unknown>
+
+2026-12-19 01:56:56 | ERROR    | Error Scraping https://www.daraz.pk/products/daling-dl-9218-3-in-1-cpmact-size-rechargeable-hair-clipper-shaver-beard-styling-hair-removal-machine-i802042243-s3685099733.html: Message: 
+Stacktrace:
+#0 0x563ba9413eca <unknown>
+#1 0x563ba8c19275 <unknown>
+#2 0x563ba8c5b891 <unknown>
+#3 0x563ba8c5ba91 <unknown>
+#4 0x563ba8c98bc4 <unknown>
+#5 0x563ba8c97233 <unknown>
+#6 0x563ba8c96a49 <unknown>
+#7 0x563ba8c52617 <unknown>
+#8 0x563ba8c5192f <unknown>
+#9 0x563ba8c52401 <unknown>
+#10 0x563ba93ce28c <unknown>
+#11 0x563ba93d640b <unknown>
+#12 0x563ba93bf5e5 <unknown>
+#13 0x563ba93d703e <unknown>
+#14 0x563ba93a7389 <unknown>
+#15 0x563ba93fe5a8 <unknown>
+#16 0x563ba93fe749 <unknown>
+#17 0x563ba9412562 <unknown>
+#18 0x7f855b0abf2b <unknown>
+#19 0x7f855b13f65c <unknown>
+
+2026-12-19 01:56:56 | WARNING  | Skipping Hair Clipper Shaver - could not scrape price
+2026-12-19 01:56:56 | WARNING  | Skipping Hair Clipper Shaver - could not scrape price
+2026-12-19 01:56:56 | INFO     | Checking: Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML
+2026-12-19 01:56:56 | INFO     | Checking: Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML
+2026-12-19 01:57:57 | INFO     | Opening chrome for: https://www.daraz.pk/products/150-i933235657-s3989822095.html
+2026-12-19 01:57:57 | INFO     | Opening chrome for: https://www.daraz.pk/products/150-i933235657-s3989822095.html
+2026-12-19 01:15:15 | ERROR    | Error Scraping https://www.daraz.pk/products/150-i933235657-s3989822095.html: Message: 
+Stacktrace:
+#0 0x56501c897eca <unknown>
+#1 0x56501c09d275 <unknown>
+#2 0x56501c0df891 <unknown>
+#3 0x56501c0dfa91 <unknown>
+#4 0x56501c11cbc4 <unknown>
+#5 0x56501c11b233 <unknown>
+#6 0x56501c11aa49 <unknown>
+#7 0x56501c0d6617 <unknown>
+#8 0x56501c0d592f <unknown>
+#9 0x56501c0d6401 <unknown>
+#10 0x56501c85228c <unknown>
+#11 0x56501c85a40b <unknown>
+#12 0x56501c8435e5 <unknown>
+#13 0x56501c85b03e <unknown>
+#14 0x56501c82b389 <unknown>
+#15 0x56501c8825a8 <unknown>
+#16 0x56501c882749 <unknown>
+#17 0x56501c896562 <unknown>
+#18 0x7f5aa4cabf2b <unknown>
+#19 0x7f5aa4d3f65c <unknown>
+
+2026-12-19 01:15:15 | ERROR    | Error Scraping https://www.daraz.pk/products/150-i933235657-s3989822095.html: Message: 
+Stacktrace:
+#0 0x56501c897eca <unknown>
+#1 0x56501c09d275 <unknown>
+#2 0x56501c0df891 <unknown>
+#3 0x56501c0dfa91 <unknown>
+#4 0x56501c11cbc4 <unknown>
+#5 0x56501c11b233 <unknown>
+#6 0x56501c11aa49 <unknown>
+#7 0x56501c0d6617 <unknown>
+#8 0x56501c0d592f <unknown>
+#9 0x56501c0d6401 <unknown>
+#10 0x56501c85228c <unknown>
+#11 0x56501c85a40b <unknown>
+#12 0x56501c8435e5 <unknown>
+#13 0x56501c85b03e <unknown>
+#14 0x56501c82b389 <unknown>
+#15 0x56501c8825a8 <unknown>
+#16 0x56501c882749 <unknown>
+#17 0x56501c896562 <unknown>
+#18 0x7f5aa4cabf2b <unknown>
+#19 0x7f5aa4d3f65c <unknown>
+
+2026-12-19 01:15:15 | WARNING  | Skipping Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML - could not scrape price
+2026-12-19 01:15:15 | WARNING  | Skipping Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML - could not scrape price
+2026-12-19 01:15:15 | INFO     | Checking: Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML
+2026-12-19 01:15:15 | INFO     | Checking: Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML
+2026-12-19 01:15:15 | INFO     | Opening chrome for: https://www.daraz.pk/products/200-i932726307-s3989239673.html
+2026-12-19 01:15:15 | INFO     | Opening chrome for: https://www.daraz.pk/products/200-i932726307-s3989239673.html
+2026-12-19 01:34:34 | ERROR    | Error Scraping https://www.daraz.pk/products/200-i932726307-s3989239673.html: Message: 
+Stacktrace:
+#0 0x5563e11cfeca <unknown>
+#1 0x5563e09d5275 <unknown>
+#2 0x5563e0a17891 <unknown>
+#3 0x5563e0a17a91 <unknown>
+#4 0x5563e0a54bc4 <unknown>
+#5 0x5563e0a53233 <unknown>
+#6 0x5563e0a52a49 <unknown>
+#7 0x5563e0a0e617 <unknown>
+#8 0x5563e0a0d92f <unknown>
+#9 0x5563e0a0e401 <unknown>
+#10 0x5563e118a28c <unknown>
+#11 0x5563e119240b <unknown>
+#12 0x5563e117b5e5 <unknown>
+#13 0x5563e119303e <unknown>
+#14 0x5563e1163389 <unknown>
+#15 0x5563e11ba5a8 <unknown>
+#16 0x5563e11ba749 <unknown>
+#17 0x5563e11ce562 <unknown>
+#18 0x7f437baabf2b <unknown>
+#19 0x7f437bb3f65c <unknown>
+
+2026-12-19 01:34:34 | ERROR    | Error Scraping https://www.daraz.pk/products/200-i932726307-s3989239673.html: Message: 
+Stacktrace:
+#0 0x5563e11cfeca <unknown>
+#1 0x5563e09d5275 <unknown>
+#2 0x5563e0a17891 <unknown>
+#3 0x5563e0a17a91 <unknown>
+#4 0x5563e0a54bc4 <unknown>
+#5 0x5563e0a53233 <unknown>
+#6 0x5563e0a52a49 <unknown>
+#7 0x5563e0a0e617 <unknown>
+#8 0x5563e0a0d92f <unknown>
+#9 0x5563e0a0e401 <unknown>
+#10 0x5563e118a28c <unknown>
+#11 0x5563e119240b <unknown>
+#12 0x5563e117b5e5 <unknown>
+#13 0x5563e119303e <unknown>
+#14 0x5563e1163389 <unknown>
+#15 0x5563e11ba5a8 <unknown>
+#16 0x5563e11ba749 <unknown>
+#17 0x5563e11ce562 <unknown>
+#18 0x7f437baabf2b <unknown>
+#19 0x7f437bb3f65c <unknown>
+
+2026-12-19 01:34:34 | WARNING  | Skipping Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML - could not scrape price
+2026-12-19 01:34:34 | WARNING  | Skipping Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML - could not scrape price
+2026-12-19 01:34:34 | INFO     | Checking: umar anas
+2026-12-19 01:34:34 | INFO     | Checking: umar anas
+2026-12-19 01:34:34 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-19 01:34:34 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-19 01:53:53 | ERROR    | Error Scraping https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html: Message: 
+Stacktrace:
+#0 0x556e903f1eca <unknown>
+#1 0x556e8fbf7275 <unknown>
+#2 0x556e8fc39891 <unknown>
+#3 0x556e8fc39a91 <unknown>
+#4 0x556e8fc76bc4 <unknown>
+#5 0x556e8fc75233 <unknown>
+#6 0x556e8fc74a49 <unknown>
+#7 0x556e8fc30617 <unknown>
+#8 0x556e8fc2f92f <unknown>
+#9 0x556e8fc30401 <unknown>
+#10 0x556e903ac28c <unknown>
+#11 0x556e903b440b <unknown>
+#12 0x556e9039d5e5 <unknown>
+#13 0x556e903b503e <unknown>
+#14 0x556e90385389 <unknown>
+#15 0x556e903dc5a8 <unknown>
+#16 0x556e903dc749 <unknown>
+#17 0x556e903f0562 <unknown>
+#18 0x7f213b2abf2b <unknown>
+#19 0x7f213b33f65c <unknown>
+
+2026-12-19 01:53:53 | ERROR    | Error Scraping https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html: Message: 
+Stacktrace:
+#0 0x556e903f1eca <unknown>
+#1 0x556e8fbf7275 <unknown>
+#2 0x556e8fc39891 <unknown>
+#3 0x556e8fc39a91 <unknown>
+#4 0x556e8fc76bc4 <unknown>
+#5 0x556e8fc75233 <unknown>
+#6 0x556e8fc74a49 <unknown>
+#7 0x556e8fc30617 <unknown>
+#8 0x556e8fc2f92f <unknown>
+#9 0x556e8fc30401 <unknown>
+#10 0x556e903ac28c <unknown>
+#11 0x556e903b440b <unknown>
+#12 0x556e9039d5e5 <unknown>
+#13 0x556e903b503e <unknown>
+#14 0x556e90385389 <unknown>
+#15 0x556e903dc5a8 <unknown>
+#16 0x556e903dc749 <unknown>
+#17 0x556e903f0562 <unknown>
+#18 0x7f213b2abf2b <unknown>
+#19 0x7f213b33f65c <unknown>
+
+2026-12-19 01:53:53 | WARNING  | Skipping umar anas - could not scrape price
+2026-12-19 01:53:53 | WARNING  | Skipping umar anas - could not scrape price
+2026-12-19 01:53:53 | INFO     | Checking: umar
+2026-12-19 01:53:53 | INFO     | Checking: umar
+2026-12-19 01:54:54 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-19 01:54:54 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-19 01:13:13 | ERROR    | Error Scraping https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html: Message: 
+Stacktrace:
+#0 0x563315367eca <unknown>
+#1 0x563314b6d275 <unknown>
+#2 0x563314baf891 <unknown>
+#3 0x563314bafa91 <unknown>
+#4 0x563314becbc4 <unknown>
+#5 0x563314beb233 <unknown>
+#6 0x563314beaa49 <unknown>
+#7 0x563314ba6617 <unknown>
+#8 0x563314ba592f <unknown>
+#9 0x563314ba6401 <unknown>
+#10 0x56331532228c <unknown>
+#11 0x56331532a40b <unknown>
+#12 0x5633153135e5 <unknown>
+#13 0x56331532b03e <unknown>
+#14 0x5633152fb389 <unknown>
+#15 0x5633153525a8 <unknown>
+#16 0x563315352749 <unknown>
+#17 0x563315366562 <unknown>
+#18 0x7f121b6abf2b <unknown>
+#19 0x7f121b73f65c <unknown>
+
+2026-12-19 01:13:13 | ERROR    | Error Scraping https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html: Message: 
+Stacktrace:
+#0 0x563315367eca <unknown>
+#1 0x563314b6d275 <unknown>
+#2 0x563314baf891 <unknown>
+#3 0x563314bafa91 <unknown>
+#4 0x563314becbc4 <unknown>
+#5 0x563314beb233 <unknown>
+#6 0x563314beaa49 <unknown>
+#7 0x563314ba6617 <unknown>
+#8 0x563314ba592f <unknown>
+#9 0x563314ba6401 <unknown>
+#10 0x56331532228c <unknown>
+#11 0x56331532a40b <unknown>
+#12 0x5633153135e5 <unknown>
+#13 0x56331532b03e <unknown>
+#14 0x5633152fb389 <unknown>
+#15 0x5633153525a8 <unknown>
+#16 0x563315352749 <unknown>
+#17 0x563315366562 <unknown>
+#18 0x7f121b6abf2b <unknown>
+#19 0x7f121b73f65c <unknown>
+
+2026-12-19 01:13:13 | WARNING  | Skipping umar - could not scrape price
+2026-12-19 01:13:13 | WARNING  | Skipping umar - could not scrape price
+2026-12-19 01:13:13 | INFO     | Checking: umar
+2026-12-19 01:13:13 | INFO     | Checking: umar
+2026-12-19 01:14:14 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-19 01:14:14 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-19 01:32:32 | ERROR    | Error Scraping https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html: Message: 
+Stacktrace:
+#0 0x55f2ea106eca <unknown>
+#1 0x55f2e990c275 <unknown>
+#2 0x55f2e994e891 <unknown>
+#3 0x55f2e994ea91 <unknown>
+#4 0x55f2e998bbc4 <unknown>
+#5 0x55f2e998a233 <unknown>
+#6 0x55f2e9989a49 <unknown>
+#7 0x55f2e9945617 <unknown>
+#8 0x55f2e994492f <unknown>
+#9 0x55f2e9945401 <unknown>
+#10 0x55f2ea0c128c <unknown>
+#11 0x55f2ea0c940b <unknown>
+#12 0x55f2ea0b25e5 <unknown>
+#13 0x55f2ea0ca03e <unknown>
+#14 0x55f2ea09a389 <unknown>
+#15 0x55f2ea0f15a8 <unknown>
+#16 0x55f2ea0f1749 <unknown>
+#17 0x55f2ea105562 <unknown>
+#18 0x7f1dd56abf2b <unknown>
+#19 0x7f1dd573f65c <unknown>
+
+2026-12-19 01:32:32 | ERROR    | Error Scraping https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html: Message: 
+Stacktrace:
+#0 0x55f2ea106eca <unknown>
+#1 0x55f2e990c275 <unknown>
+#2 0x55f2e994e891 <unknown>
+#3 0x55f2e994ea91 <unknown>
+#4 0x55f2e998bbc4 <unknown>
+#5 0x55f2e998a233 <unknown>
+#6 0x55f2e9989a49 <unknown>
+#7 0x55f2e9945617 <unknown>
+#8 0x55f2e994492f <unknown>
+#9 0x55f2e9945401 <unknown>
+#10 0x55f2ea0c128c <unknown>
+#11 0x55f2ea0c940b <unknown>
+#12 0x55f2ea0b25e5 <unknown>
+#13 0x55f2ea0ca03e <unknown>
+#14 0x55f2ea09a389 <unknown>
+#15 0x55f2ea0f15a8 <unknown>
+#16 0x55f2ea0f1749 <unknown>
+#17 0x55f2ea105562 <unknown>
+#18 0x7f1dd56abf2b <unknown>
+#19 0x7f1dd573f65c <unknown>
+
+2026-12-19 01:32:32 | WARNING  | Skipping umar - could not scrape price
+2026-12-19 01:32:32 | WARNING  | Skipping umar - could not scrape price
+2026-12-19 01:32:32 | INFO     | All checks completed. Worker shutting down.
+2026-12-19 01:32:32 | INFO     | All checks completed. Worker shutting down.
