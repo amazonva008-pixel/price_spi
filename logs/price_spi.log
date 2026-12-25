@@ -118457,3 +118457,59 @@ Stacktrace:
 2026-12-25 17:40:40 | WARNING  | Skipping umar - could not scrape price
 2026-12-25 17:40:40 | INFO     | All checks completed. Worker shutting down.
 2026-12-25 17:40:40 | INFO     | All checks completed. Worker shutting down.
+2026-12-25 22:03:03 | INFO     | Price Spy Engine Triggered by Automation...
+2026-12-25 22:03:03 | INFO     | Price Spy Engine Triggered by Automation...
+2026-12-25 22:03:03 | INFO     | Checking: Hair Clipper Shaver
+2026-12-25 22:03:03 | INFO     | Checking: Hair Clipper Shaver
+2026-12-25 22:11:11 | INFO     | Opening chrome for: https://www.daraz.pk/products/daling-dl-9218-3-in-1-cpmact-size-rechargeable-hair-clipper-shaver-beard-styling-hair-removal-machine-i802042243-s3685099733.html
+2026-12-25 22:11:11 | INFO     | Opening chrome for: https://www.daraz.pk/products/daling-dl-9218-3-in-1-cpmact-size-rechargeable-hair-clipper-shaver-beard-styling-hair-removal-machine-i802042243-s3685099733.html
+2026-12-25 22:18:18 | DEBUG    | Product: Hair Clipper Shaver | Current: Rs.1999.0 | Last: Rs.1999.0
+2026-12-25 22:18:18 | DEBUG    | Product: Hair Clipper Shaver | Current: Rs.1999.0 | Last: Rs.1999.0
+2026-12-25 22:18:18 | INFO     | No change for Hair Clipper Shaver - RS. 1999.0
+2026-12-25 22:18:18 | INFO     | No change for Hair Clipper Shaver - RS. 1999.0
+2026-12-25 22:18:18 | INFO     | Checking: Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML
+2026-12-25 22:18:18 | INFO     | Checking: Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML
+2026-12-25 22:18:18 | INFO     | Opening chrome for: https://www.daraz.pk/products/150-i933235657-s3989822095.html
+2026-12-25 22:18:18 | INFO     | Opening chrome for: https://www.daraz.pk/products/150-i933235657-s3989822095.html
+2026-12-25 22:22:22 | DEBUG    | Product: Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML | Current: Rs.2085.0 | Last: Rs.2195.0
+2026-12-25 22:22:22 | DEBUG    | Product: Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML | Current: Rs.2085.0 | Last: Rs.2195.0
+2026-12-25 22:22:22 | WARNING  | Price DROPPED! Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML | Rs.2195.0 -> Rs. 2085.0
+2026-12-25 22:22:22 | WARNING  | Price DROPPED! Alfatah Mall GARNIER PURE DEEP PORE WASH 150ML | Rs.2195.0 -> Rs. 2085.0
+2026-12-25 22:22:22 | ERROR    | ❌ Discord rejected the message. Status: 404, Error: {"message": "Unknown Webhook", "code": 10015}
+2026-12-25 22:22:22 | ERROR    | ❌ Discord rejected the message. Status: 404, Error: {"message": "Unknown Webhook", "code": 10015}
+2026-12-25 22:22:22 | INFO     | Checking: Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML
+2026-12-25 22:22:22 | INFO     | Checking: Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML
+2026-12-25 22:23:23 | INFO     | Opening chrome for: https://www.daraz.pk/products/200-i932726307-s3989239673.html
+2026-12-25 22:23:23 | INFO     | Opening chrome for: https://www.daraz.pk/products/200-i932726307-s3989239673.html
+2026-12-25 22:27:27 | DEBUG    | Product: Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML | Current: Rs.6890.0 | Last: Rs.7255.0
+2026-12-25 22:27:27 | DEBUG    | Product: Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML | Current: Rs.6890.0 | Last: Rs.7255.0
+2026-12-25 22:27:27 | WARNING  | Price DROPPED! Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML | Rs.7255.0 -> Rs. 6890.0
+2026-12-25 22:27:27 | WARNING  | Price DROPPED! Alfatah Mall PIGMENTBIO FOAMING CREAM 200 ML | Rs.7255.0 -> Rs. 6890.0
+2026-12-25 22:27:27 | ERROR    | ❌ Discord rejected the message. Status: 404, Error: {"message": "Unknown Webhook", "code": 10015}
+2026-12-25 22:27:27 | ERROR    | ❌ Discord rejected the message. Status: 404, Error: {"message": "Unknown Webhook", "code": 10015}
+2026-12-25 22:27:27 | INFO     | Checking: umar anas
+2026-12-25 22:27:27 | INFO     | Checking: umar anas
+2026-12-25 22:27:27 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-25 22:27:27 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-25 22:33:33 | DEBUG    | Product: umar anas | Current: Rs.157.0 | Last: Rs.157.0
+2026-12-25 22:33:33 | DEBUG    | Product: umar anas | Current: Rs.157.0 | Last: Rs.157.0
+2026-12-25 22:33:33 | INFO     | No change for umar anas - RS. 157.0
+2026-12-25 22:33:33 | INFO     | No change for umar anas - RS. 157.0
+2026-12-25 22:33:33 | INFO     | Checking: umar
+2026-12-25 22:33:33 | INFO     | Checking: umar
+2026-12-25 22:33:33 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-25 22:33:33 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-25 22:37:37 | DEBUG    | Product: umar | Current: Rs.157.0 | Last: Rs.157.0
+2026-12-25 22:37:37 | DEBUG    | Product: umar | Current: Rs.157.0 | Last: Rs.157.0
+2026-12-25 22:37:37 | INFO     | No change for umar - RS. 157.0
+2026-12-25 22:37:37 | INFO     | No change for umar - RS. 157.0
+2026-12-25 22:37:37 | INFO     | Checking: umar
+2026-12-25 22:37:37 | INFO     | Checking: umar
+2026-12-25 22:37:37 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-25 22:37:37 | INFO     | Opening chrome for: https://www.daraz.pk/products/palmolive-naturals-flawless-glow-bar-soap-130g-i251428655-s1468941203.html
+2026-12-25 22:41:41 | DEBUG    | Product: umar | Current: Rs.157.0 | Last: Rs.157.0
+2026-12-25 22:41:41 | DEBUG    | Product: umar | Current: Rs.157.0 | Last: Rs.157.0
+2026-12-25 22:41:41 | INFO     | No change for umar - RS. 157.0
+2026-12-25 22:41:41 | INFO     | No change for umar - RS. 157.0
+2026-12-25 22:41:41 | INFO     | All checks completed. Worker shutting down.
+2026-12-25 22:41:41 | INFO     | All checks completed. Worker shutting down.
